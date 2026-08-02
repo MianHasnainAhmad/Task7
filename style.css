@@ -1,0 +1,403 @@
+/* ===========================
+   Google Font
+=========================== 
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ===========================
+   Global Styles
+=========================== 
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f7fc;
+}
+
+/* ===========================
+   Header
+=========================== 
+
+header{
+    background: linear-gradient(135deg, #0d6efd, #4f8dfd);
+}
+
+header h1{
+    font-weight: 700;
+}
+
+header p{
+    font-size: 15px;
+    letter-spacing: .5px;
+}
+
+/* ===========================
+   Cards
+=========================== 
+
+.card{
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.card:hover{
+    transform: translateY(-3px);
+}
+
+/* ===========================
+   Form
+=========================== 
+
+.form-label{
+    font-weight: 600;
+    color: #444;
+}
+
+.form-control{
+    border-radius: 10px;
+    padding: 10px 15px;
+}
+
+.form-control:focus{
+    box-shadow: none;
+    border-color: #0d6efd;
+}
+
+/* ===========================
+   Button
+=========================== 
+
+.btn-primary{
+    border-radius: 10px;
+    padding: 10px;
+    font-weight: 600;
+}
+
+/* ===========================
+   Table
+=========================== 
+.table{
+    margin-bottom: 0;
+}
+
+.table thead th{
+    vertical-align: middle;
+}
+
+.table tbody td{
+    vertical-align: middle;
+}
+
+/* ===========================
+   Error Messages
+=========================== 
+
+.text-danger{
+    font-size: 13px;
+}
+
+/* ===========================
+   Student Count Badge
+=========================== 
+
+.badge{
+    padding: 10px 14px;
+    border-radius: 10px;
+}
+
+/* ===========================
+   Responsive
+=========================== 
+
+@media (max-width: 768px){
+
+    header h1{
+        font-size: 28px;
+    }
+
+    .card{
+        margin-bottom: 20px;
+    }
+
+}*/
+
+/* ==============================
+   Global Styling
+============================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+
+    background: linear-gradient(135deg,#eef2ff,#f8fafc);
+
+    min-height:100vh;
+
+    font-family: "Segoe UI", sans-serif;
+
+}
+
+
+
+/* ==============================
+   Header
+============================== */
+
+
+header{
+
+    background: linear-gradient(135deg,#2563eb,#4f46e5) !important;
+
+}
+
+
+header h1{
+
+    font-size:2.2rem;
+
+    letter-spacing:1px;
+
+}
+
+
+header p{
+
+    opacity:0.9;
+
+}
+
+
+
+/* ==============================
+   Cards
+============================== */
+
+
+.card{
+
+    border-radius:20px !important;
+
+    transition:0.3s ease;
+
+}
+
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 15px 30px rgba(0,0,0,0.12) !important;
+
+}
+
+
+
+.card h3{
+
+    font-weight:700;
+
+    color:#1e293b;
+
+}
+
+
+
+/* ==============================
+   Form Inputs
+============================== */
+
+
+.form-control{
+
+    border-radius:12px;
+
+    padding:12px;
+
+    border:1px solid #cbd5e1;
+
+}
+
+
+.form-control:focus{
+
+    border-color:#2563eb;
+
+    box-shadow:0 0 0 0.2rem rgba(37,99,235,.15);
+
+}
+
+
+
+/* ==============================
+   Labels
+============================== */
+
+
+.form-label{
+
+    font-weight:600;
+
+    color:#334155;
+
+}
+
+
+
+/* ==============================
+   Error Messages
+============================== */
+
+
+small{
+
+    font-size:13px;
+
+}
+
+
+
+/* ==============================
+   Buttons
+============================== */
+
+
+.btn-primary{
+
+    background:linear-gradient(
+        135deg,
+        #2563eb,
+        #4f46e5
+    );
+
+    border:none;
+
+    padding:12px;
+
+    border-radius:12px;
+
+    font-weight:600;
+
+}
+
+
+
+.btn-primary:hover{
+
+    opacity:0.9;
+
+    transform:scale(1.02);
+
+}
+
+
+
+.editBtn{
+
+    border-radius:8px;
+
+}
+
+
+.deleteBtn{
+
+    border-radius:8px;
+
+}
+
+
+
+/* ==============================
+   Table
+============================== */
+
+
+.table{
+
+    overflow:hidden;
+
+}
+
+
+
+.table thead th{
+
+    font-weight:700;
+
+    color:#1e3a8a;
+
+}
+
+
+
+.table tbody tr{
+
+    transition:0.2s;
+
+}
+
+
+.table tbody tr:hover{
+
+    background:#eff6ff;
+
+    transform:scale(1.01);
+
+}
+
+
+
+/* ==============================
+   Badge
+============================== */
+
+
+.badge{
+
+    padding:10px 15px;
+
+    border-radius:20px;
+
+}
+
+
+
+/* ==============================
+   Mobile Responsive
+============================== */
+
+
+@media(max-width:768px){
+
+
+    header h1{
+
+        font-size:1.5rem;
+
+    }
+
+
+    .card{
+
+        margin-bottom:20px;
+
+    }
+
+
+    table{
+
+        font-size:14px;
+
+    }
+
+
+}
